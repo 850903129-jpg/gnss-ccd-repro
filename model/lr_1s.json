@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "model": "binary LogisticRegression; positive-class probability = sigmoid(X @ coef + intercept)",
+  "window_frames": 50,
+  "stride_frames": 25,
+  "window_seconds": 1.0,
+  "stride_seconds": 0.5,
+  "frame_rate_hz": 50,
+  "C": 0.5,
+  "max_iter": 3000,
+  "solver": "lbfgs",
+  "n_training_windows": 2109,
+  "n_positive_windows": 796,
+  "n_features": 28,
+  "feature_names": [
+    "mean_log10_abs_P_PRN3",
+    "mean_abs_E_over_abs_P_PRN3",
+    "mean_abs_L_over_abs_P_PRN3",
+    "mean_carrier_frequency_PRN3",
+    "mean_code_phase_increment_PRN3",
+    "mean_ccd_rate_pipeline_proxy_PRN3",
+    "mean_C_N0_PRN3",
+    "mean_log10_abs_P_PRN6",
+    "mean_abs_E_over_abs_P_PRN6",
+    "mean_abs_L_over_abs_P_PRN6",
+    "mean_carrier_frequency_PRN6",
+    "mean_code_phase_increment_PRN6",
+    "mean_ccd_rate_pipeline_proxy_PRN6",
+    "mean_C_N0_PRN6",
+    "std_log10_abs_P_PRN3",
+    "std_abs_E_over_abs_P_PRN3",
+    "std_abs_L_over_abs_P_PRN3",
+    "std_carrier_frequency_PRN3",
+    "std_code_phase_increment_PRN3",
+    "std_ccd_rate_pipeline_proxy_PRN3",
+    "std_C_N0_PRN3",
+    "std_log10_abs_P_PRN6",
+    "std_abs_E_over_abs_P_PRN6",
+    "std_abs_L_over_abs_P_PRN6",
+    "std_carrier_frequency_PRN6",
+    "std_code_phase_increment_PRN6",
+    "std_ccd_rate_pipeline_proxy_PRN6",
+    "std_C_N0_PRN6"
+  ],
+  "coef": [
+    0.4365309609273376,
+    0.4539289658389619,
+    0.3873008797878698,
+    0.04154902066362728,
+    2.1338830388696548e-06,
+    0.009103057206287414,
+    -0.5217297801112486,
+    1.1680236654963387,
+    2.0373562424451137,
+    2.3263791943271808,
+    -0.03631853935098696,
+    -3.1973261197494114e-06,
+    -0.0025400331273666334,
+    -1.0157922371243253,
+    0.26156108929307237,
+    -0.19706605493006651,
+    0.3840657117111553,
+    0.004182704957775689,
+    -4.903807490063156e-07,
+    0.025866317201232416,
+    -1.1337700223484073,
+    1.9322101495113775,
+    0.5364930763742682,
+    1.1189033472747556,
+    0.18935167377929094,
+    2.9785886058991333e-06,
+    0.017187046616195623,
+    -1.2727770495049477
+  ],
+  "intercept": 0.43314977249550957,
+  "training_files": [
+    {
+      "file": "cleanStatic_s0_pm.npz",
+      "sha256": "39c545f2c0cd60a1852671bab19d3844ddb07e61a48a915e5a685053d18a4d69"
+    },
+    {
+      "file": "cleanStatic_s1_pm.npz",
+      "sha256": "1ba1bbb6bc59d64163ea321ba6f738dc03c9f61fc7fef2ec0866576f07002f05"
+    },
+    {
+      "file": "cleanStatic_s5_pm.npz",
+      "sha256": "fc2805840742ba087b66570b593d58848a2ce65a6601f4578c0d3a01efbf6f3f"
+    },
+    {
+      "file": "ds1_s0_pm.npz",
+      "sha256": "e12097f2511fdff892fcdf22ad6192e023b53e84a0335b0a79b1a3060e0d4a45"
+    },
+    {
+      "file": "ds1_s1_pm.npz",
+      "sha256": "db6a142c08aaec980406354d1ba1c8196e7b74e6a31ab2216738dab59fd649ce"
+    },
+    {
+      "file": "ds2_s0_pm.npz",
+      "sha256": "1098e8f689f32e03c5569f97d812f3dc6515f73daaf8d871b790e9b8eb848954"
+    },
+    {
+      "file": "ds2_s1_pm.npz",
+      "sha256": "10f9634116f80e70365256220e5469367986f5c691c7de9c03ca2117df59343e"
+    },
+    {
+      "file": "ds3_s0_pm.npz",
+      "sha256": "a83f487ff470fe894f4533ee947483f0295baa036431a6b20d946cee1e35aff0"
+    },
+    {
+      "file": "ds3_s1_pm.npz",
+      "sha256": "c2b1746077e59a3a3de5d7f98087a452a127033c7601c361065a479b6006706b"
+    },
+    {
+      "file": "ds4_s0_pm.npz",
+      "sha256": "96526228f2705ede726c1a5776c379107ddeaeaa0c995ef456564e46c848e271"
+    },
+    {
+      "file": "ds4_s1_pm.npz",
+      "sha256": "08f967b981c1ac1506d0fe2fa04700b9a879a7037c027dbd3ec7132a6300ac68"
+    }
+  ],
+  "training_scope": "power-matched synthetic injections on cleanStatic/ds1-ds4; ds7/ds8 excluded",
+  "python_version": "3.9.23",
+  "numpy_version": "2.0.2",
+  "sklearn_version": "1.6.1"
+}

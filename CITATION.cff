@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this minimal reproduction, cite the associated T1 manuscript and TEXBAT."
+title: "T1 TEXBAT Minimal Reproduction"
+version: 0.1.0
+date-released: 2026-12-14
+license: MIT
+authors:
+  - name: "Anonymous T1 authors"
